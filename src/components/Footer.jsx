@@ -31,9 +31,6 @@ export function Footer({ onBrand }) {
             <a className={linkClass} href="#services">
               Service solutions
             </a>
-            <a className={linkClass} href="#business">
-              Business lines
-            </a>
           </div>
           <div>
             <h4 className="mb-3.5 text-[0.87rem] font-bold">Connect</h4>

@@ -1,6 +1,5 @@
 import { offers } from '../data/content'
-import { Section, SectionHead, ServiceIcon, Wrap, Button } from './ui'
-import { Icon } from './Icons'
+import { Section, SectionHead, ServiceIcon, Wrap } from './ui'
 
 export function Services() {
   return (
@@ -54,10 +53,6 @@ export function Services() {
               approvals and qualified partners.
             </p>
           </div>
-          <Button href="#business" className="shrink-0">
-            Review business lines
-            <Icon name="arrow" className="size-[18px] shrink-0" />
-          </Button>
         </div>
       </Wrap>
     </Section>

@@ -23,10 +23,6 @@ export function Hero() {
               Explore service solutions
               <Icon name="arrow" className="size-[18px] shrink-0" />
             </Button>
-            <Button href="#business" variant="outline" className="max-[520px]:w-full">
-              Explore business lines
-              <Icon name="arrow" className="size-[18px] shrink-0" />
-            </Button>
           </div>
           <div className="mt-9 flex items-center gap-[11px] text-[0.78rem] text-[#b7cce4] before:inline-block before:size-[7px] before:shrink-0 before:rounded-full before:bg-gold before:shadow-[0_0_15px_var(--color-gold)] max-[850px]:mt-6">
             Rooted in service. Designed for lasting impact.

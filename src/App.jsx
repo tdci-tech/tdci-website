@@ -1,7 +1,6 @@
 import { useEffect, useRef, useState } from 'react'
 import { About } from './components/About'
 import { Approach } from './components/Approach'
-import { Businesses } from './components/Businesses'
 import { Contact } from './components/Contact'
 import { DetailDialog } from './components/DetailDialog'
 import { Footer } from './components/Footer'
@@ -55,27 +54,6 @@ export default function App() {
     else setView(null)
   }
 
-  function openProfile(key, trigger) {
-    remember(trigger)
-    setView((current) => {
-      if (current?.kind === 'profile' && current.key !== key) {
-        return { kind: 'profile', key, history: [...current.history, current.key] }
-      }
-      return { kind: 'profile', key, history: [] }
-    })
-  }
-
-  function backProfile() {
-    setView((current) => {
-      if (current?.kind !== 'profile' || current.history.length === 0) return current
-      return {
-        kind: 'profile',
-        key: current.history[current.history.length - 1],
-        history: current.history.slice(0, -1),
-      }
-    })
-  }
-
   return (
     <>
       <a
@@ -91,7 +69,6 @@ export default function App() {
         <Services />
         <About />
         <Approach />
-        <Businesses onOpen={openProfile} />
         <Impact onOpen={(trigger) => openView({ kind: 'impact' }, trigger)} />
         <Contact interest={interest} onInterest={setInterest} />
       </main>
@@ -101,7 +78,6 @@ export default function App() {
         view={view}
         onClose={handleDialogClose}
         onDiscuss={discuss}
-        onBack={backProfile}
       />
     </>
   )

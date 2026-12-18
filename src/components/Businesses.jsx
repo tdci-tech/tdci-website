@@ -9,7 +9,7 @@ export function Businesses({ onOpen }) {
   )
 
   return (
-    <Section id="business">
+    <Section id="business" className="businesses bg-white">
       <Wrap>
         <SectionHead
           eyebrow="TDCI business portfolio"

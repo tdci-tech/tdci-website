@@ -1,5 +1,11 @@
 const paths = {
   arrow: <path d="M4 12h15m-6-6 6 6-6 6" />,
+  chevronsDown: (
+    <>
+      <path d="m7 6 5 5 5-5" />
+      <path d="m7 13 5 5 5-5" />
+    </>
+  ),
   people: (
     <>
       <circle cx="9" cy="7" r="3" />

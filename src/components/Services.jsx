@@ -3,7 +3,7 @@ import { Section, SectionHead, ServiceIcon, Wrap } from './ui'
 
 export function Services() {
   return (
-    <Section id="services" className="bg-white">
+    <Section id="services" className="services bg-white">
       <Wrap>
         <SectionHead
           eyebrow="Client service solutions"

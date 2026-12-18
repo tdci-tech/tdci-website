@@ -7,7 +7,6 @@ import { Footer } from './components/Footer'
 import { Header } from './components/Header'
 import { Hero } from './components/Hero'
 import { Impact } from './components/Impact'
-import { ServiceStrip } from './components/ServiceStrip'
 import { Services } from './components/Services'
 
 export default function App() {
@@ -65,7 +64,6 @@ export default function App() {
       <Header />
       <main id="main">
         <Hero />
-        <ServiceStrip />
         <Services />
         <About />
         <Approach />

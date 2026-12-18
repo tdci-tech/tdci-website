@@ -6,7 +6,7 @@ export function Impact({ onOpen }) {
   return (
     <Section
       id="impact"
-      className="relative overflow-hidden bg-navy text-white after:pointer-events-none after:absolute after:-top-[220px] after:-right-[210px] after:size-[650px] after:rounded-full after:border after:border-white/7 after:shadow-[0_0_0_65px_#ffffff05,0_0_0_130px_#ffffff03]"
+      className="impact relative overflow-hidden bg-navy text-white after:pointer-events-none after:absolute after:-top-[220px] after:-right-[210px] after:size-[650px] after:rounded-full after:border after:border-white/7 after:shadow-[0_0_0_65px_#ffffff05,0_0_0_130px_#ffffff03]"
     >
       <Wrap className="relative z-[1] grid grid-cols-2 items-center gap-[68px] max-[1100px]:gap-9 max-[850px]:grid-cols-1 max-[850px]:gap-8">
         <div>

@@ -4,7 +4,7 @@ import { Section, SectionHead, Wrap } from './ui'
 
 export function Approach() {
   return (
-    <Section id="approach" className="bg-light">
+    <Section id="approach" className="approach bg-light">
       <Wrap>
         <SectionHead eyebrow="The TDCI operating framework" title={'Four pillars.\nOne direction.'}>
           Our connected practices move organizations from purpose to unified performance —

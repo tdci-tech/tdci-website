@@ -40,7 +40,7 @@ export function Contact({ interest, onInterest }) {
   }
 
   return (
-    <Section id="contact" className="bg-light">
+    <Section id="contact" className="contact bg-light">
       <Wrap className="grid grid-cols-[0.83fr_1.17fr] items-start gap-[70px] max-[1100px]:gap-9 max-[850px]:grid-cols-1 max-[850px]:gap-8">
         <div>
           <Eyebrow>Let's work together</Eyebrow>

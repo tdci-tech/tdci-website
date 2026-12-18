@@ -38,7 +38,7 @@ const vision = [
 
 export function About() {
   return (
-    <Section id="about">
+    <Section id="about" className="about bg-white">
       <Wrap className="grid grid-cols-[1.05fr_0.95fr] items-stretch gap-[72px] max-[1100px]:gap-9 max-[850px]:grid-cols-1 max-[850px]:gap-8">
         <div>
           <Eyebrow>Who we are</Eyebrow>

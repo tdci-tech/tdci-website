@@ -20,8 +20,12 @@ export function ServiceStrip() {
             <span className={`inline-flex ${item.color}`}>
               <Icon name={item.icon} className="size-[22px]" strokeWidth={1.6} />
             </span>
-            <b className="text-[0.92rem] leading-tight font-bold tracking-[-0.02em] group-hover:text-[#096ac2]">
-              {item.label}
+            <b className="text-[0.92rem] leading-[1.25] font-bold tracking-[-0.02em] group-hover:text-[#096ac2]">
+              {item.label.split('\n').map((line) => (
+                <span key={line} className="block">
+                  {line}
+                </span>
+              ))}
             </b>
           </a>
         ))}

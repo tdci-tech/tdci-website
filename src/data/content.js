@@ -8,12 +8,12 @@ export const navLinks = [
 ]
 
 export const serviceStrip = [
-  { href: '#offer-people', icon: 'people', label: 'People & workforce', color: 'text-navy' },
-  { href: '#offer-maritime', icon: 'ship', label: 'Maritime enterprise', color: 'text-blue' },
-  { href: '#offer-strategy', icon: 'target', label: 'Strategy & assurance', color: 'text-purple' },
-  { href: '#offer-delivery', icon: 'nodes', label: 'Intelligent delivery', color: 'text-[#826412]' },
-  { href: '#offer-markets', icon: 'globe', label: 'Markets & supply', color: 'text-navy' },
-  { href: '#offer-impact', icon: 'leaf', label: 'Sustainability & impact', color: 'text-purple' },
+  { href: '#offer-people', icon: 'people', label: 'People &\nworkforce', color: 'text-navy' },
+  { href: '#offer-maritime', icon: 'ship', label: 'Maritime\nenterprise', color: 'text-blue' },
+  { href: '#offer-strategy', icon: 'target', label: 'Strategy &\nassurance', color: 'text-purple' },
+  { href: '#offer-delivery', icon: 'nodes', label: 'Intelligent\ndelivery', color: 'text-[#826412]' },
+  { href: '#offer-markets', icon: 'globe', label: 'Markets &\nsupply', color: 'text-navy' },
+  { href: '#offer-impact', icon: 'leaf', label: 'Sustainability &\nimpact', color: 'text-purple' },
 ]
 
 export const offers = [

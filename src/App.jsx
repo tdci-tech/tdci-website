@@ -1,8 +1,7 @@
-import { useEffect, useRef, useState } from 'react'
+import { useState } from 'react'
 import { About } from './components/About'
 import { Approach } from './components/Approach'
 import { Contact } from './components/Contact'
-import { DetailDialog } from './components/DetailDialog'
 import { Footer } from './components/Footer'
 import { Header } from './components/Header'
 import { Hero } from './components/Hero'
@@ -10,48 +9,7 @@ import { Impact } from './components/Impact'
 import { Services } from './components/Services'
 
 export default function App() {
-  const [view, setView] = useState(null)
   const [interest, setInterest] = useState('General partnership')
-  const dialogRef = useRef(null)
-  const triggerRef = useRef(null)
-  const focusName = useRef(false)
-
-  useEffect(() => {
-    const dialog = dialogRef.current
-    if (!view || !dialog) return
-    if (!dialog.open) dialog.showModal()
-    dialog.scrollTop = 0
-  }, [view])
-
-  function remember(trigger) {
-    if (trigger) triggerRef.current = trigger
-  }
-
-  function handleDialogClose() {
-    setView(null)
-    if (focusName.current) {
-      focusName.current = false
-      document.getElementById('contact')?.scrollIntoView({ behavior: 'smooth' })
-      document.getElementById('name')?.focus({ preventScroll: true })
-      triggerRef.current = null
-      return
-    }
-    const trigger = triggerRef.current
-    triggerRef.current = null
-    if (trigger) trigger.focus({ preventScroll: true })
-  }
-
-  function openView(next, trigger) {
-    remember(trigger)
-    setView(next)
-  }
-
-  function discuss(nextInterest) {
-    setInterest(nextInterest)
-    focusName.current = true
-    if (dialogRef.current?.open) dialogRef.current.close()
-    else setView(null)
-  }
 
   return (
     <>
@@ -70,13 +28,7 @@ export default function App() {
         <Impact />
         <Contact interest={interest} onInterest={setInterest} />
       </main>
-      <Footer onBrand={(trigger) => openView({ kind: 'brand' }, trigger)} />
-      <DetailDialog
-        ref={dialogRef}
-        view={view}
-        onClose={handleDialogClose}
-        onDiscuss={discuss}
-      />
+      <Footer />
     </>
   )
 }

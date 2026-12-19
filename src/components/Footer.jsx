@@ -3,7 +3,7 @@ import { Brand, Wrap } from './ui'
 const linkClass =
   'my-2 block border-0 bg-transparent p-0 text-left text-[0.83rem] text-[#b4c7dd] hover:text-white'
 
-export function Footer({ onBrand }) {
+export function Footer() {
   return (
     <footer className="bg-deep px-0 pt-[52px] pb-[23px] text-[#e6f0fe]">
       <Wrap>
@@ -37,14 +37,10 @@ export function Footer({ onBrand }) {
             <a className={linkClass} href="#contact">
               Partnership inquiries
             </a>
-            <button type="button" className={linkClass} onClick={(event) => onBrand(event.currentTarget)}>
-              Brand guidelines
-            </button>
-            <p className="mt-[9px] text-[0.73rem] text-[#a7bad1]">Design concept · For review</p>
           </div>
         </div>
         <div className="mt-[38px] flex items-center justify-between gap-3 border-t border-white/10 pt-[17px] text-[0.73rem] text-[#a1b4cc] max-[520px]:flex-col max-[520px]:items-start">
-          <span>© 2026 Theos Doulos Continuum Inc. · Website concept</span>
+          <span>© 2026 Theos Doulos Continuum Inc.</span>
           <span>Translate · Decode · Connect · Integrate</span>
         </div>
       </Wrap>

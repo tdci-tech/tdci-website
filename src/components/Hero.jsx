@@ -8,10 +8,10 @@ export function Hero() {
       id="home"
       className="hero relative flex min-h-[calc(100svh-83px)] flex-col overflow-hidden bg-[radial-gradient(ellipse_at_center,#1d467e_0,#0b2d5b_43%,#071d3a_100%)] text-white before:pointer-events-none before:absolute before:inset-0 before:bg-[linear-gradient(#7dbbff28_1px,transparent_1px),linear-gradient(90deg,#7dbbff28_1px,transparent_1px)] before:opacity-[0.12] before:[background-size:52px_52px] max-[950px]:min-h-[calc(100svh-71px)]"
     >
-      <Wrap className="relative z-[1] flex flex-1 flex-col items-center justify-center pt-[78px] pb-24 max-[850px]:pt-16 max-[850px]:pb-[38px] max-[520px]:pt-12">
+      <Wrap className="relative z-[1] flex flex-1 flex-col items-center justify-center pt-[110px] pb-24 max-[850px]:pt-[88px] max-[850px]:pb-[38px] max-[520px]:pt-[72px]">
         <div className="relative z-[2] mx-auto flex w-full max-w-[1100px] flex-col items-center text-center">
           <Eyebrow onDark className="justify-center">
-            Company · Identity · Goal · Purpose
+            THEOS DOULOS CONTINUUM INC.
           </Eyebrow>
           <h1 className="mt-[25px] mb-[23px] w-full text-white max-[850px]:text-[clamp(3rem,7.6vw,4.8rem)] max-[520px]:text-[clamp(2.65rem,11vw,3.7rem)]">
             <span className="block">

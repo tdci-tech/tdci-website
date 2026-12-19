@@ -15,13 +15,13 @@ export function Hero() {
           </Eyebrow>
           <h1 className="mt-[25px] mb-[23px] w-full text-white max-[850px]:text-[clamp(3rem,7.6vw,4.8rem)] max-[520px]:text-[clamp(2.65rem,11vw,3.7rem)]">
             <span className="block">
-              Serving <span className="text-gold">purpose</span>.
+              Serving <span className="text-gold">purpose</span>
             </span>
             <span className="block">
-              Unlocking <span className="text-gold">human potential</span>.
+              Unlocking <span className="text-gold">human potential</span>
             </span>
             <span className="block">
-              Creating <span className="text-gold">lasting impact</span>.
+              Creating <span className="text-gold">lasting impact</span>
             </span>
           </h1>
           <p className="w-full max-w-[570px] text-[1.1rem] leading-[1.8] text-[#c6d7eb] max-[520px]:text-base">

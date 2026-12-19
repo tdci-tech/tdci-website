@@ -67,7 +67,7 @@ export default function App() {
         <Services />
         <About />
         <Approach />
-        <Impact onOpen={(trigger) => openView({ kind: 'impact' }, trigger)} />
+        <Impact />
         <Contact interest={interest} onInterest={setInterest} />
       </main>
       <Footer onBrand={(trigger) => openView({ kind: 'brand' }, trigger)} />

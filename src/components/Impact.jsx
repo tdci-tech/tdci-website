@@ -1,8 +1,8 @@
 import { impactCards } from '../data/content'
 import { Icon } from './Icons'
-import { Button, Eyebrow, Section, Wrap } from './ui'
+import { Eyebrow, Section, Wrap } from './ui'
 
-export function Impact({ onOpen }) {
+export function Impact() {
   return (
     <Section
       id="impact"
@@ -18,10 +18,6 @@ export function Impact({ onOpen }) {
             The TDC Foundation's Transcend vision extends our commitment to human empowerment,
             education, livelihood and community development.
           </p>
-          <Button className="mt-[29px]" onClick={(event) => onOpen(event.currentTarget)}>
-            Explore the impact vision
-            <Icon name="arrow" className="size-[18px] shrink-0" />
-          </Button>
         </div>
         <div className="grid grid-cols-2 gap-3 max-[520px]:gap-2">
           {impactCards.map((card) => (
